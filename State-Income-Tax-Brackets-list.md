@@ -49,3 +49,6 @@
 - West Virginia [link](https://www.bankrate.com/taxes/west-virginia-state-taxes/)
 - Wisconsin [link](https://www.bankrate.com/taxes/wisconsin-state-taxes/)
 - Wyoming [link](https://www.bankrate.com/taxes/wyoming-state-taxes/)
+
+### Standard Deduction Source ###
+https://www.taxadmin.org/assets/docs/Research/Rates/ind_inc.pdf
